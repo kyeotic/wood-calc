@@ -14,7 +14,7 @@ variable "region" {
 }
 
 variable "domain_name" {
-  default = "APP_TMP_ID.kye.dev"
+  default = "wood-calc.kye.dev"
 }
 
 variable "zone_name" {
@@ -22,7 +22,7 @@ variable "zone_name" {
 }
 
 variable "app_name" {
-  default = "APP_TMP_ID"
+  default = "wood-calc"
 }
 
 variable "cloudflare_api_token" {

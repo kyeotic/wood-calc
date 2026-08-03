@@ -6,8 +6,8 @@ Find+replace two placeholder tokens across the repo:
 
 | Token          | Meaning                                  | Example         |
 | -------------- | ---------------------------------------- | --------------- |
-| `APP_TMP_ID`   | slug-safe id (npm/worker name, domain)   | `chore-tracker` |
-| `APP_TMP_NAME` | friendly display name (PWA, page title)  | `Chore Tracker` |
+| `wood-calc`   | slug-safe id (npm/worker name, domain)   | `chore-tracker` |
+| `Wood Calc` | friendly display name (PWA, page title)  | `Chore Tracker` |
 
 Do **not** replace `APP_NAME_KV` — it's the Cloudflare KV binding identifier and must
 stay as written.

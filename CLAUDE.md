@@ -17,10 +17,10 @@ This is a template. Two placeholder tokens must be find+replaced after cloning.
 They are kept distinct so `APP_NAME_KV` (a real binding identifier referenced as a
 JS property) is never touched by the replace:
 
-- `APP_TMP_ID` — slug-safe identifiers (npm name, worker name, domain). e.g. `chore-tracker`
-- `APP_TMP_NAME` — friendly display names (PWA name, page title). e.g. `Chore Tracker`
+- `wood-calc` — slug-safe identifiers (npm name, worker name, domain). e.g. `chore-tracker`
+- `Wood Calc` — friendly display names (PWA name, page title). e.g. `Chore Tracker`
 
-Replace `APP_TMP_ID` first, then `APP_TMP_NAME`. Do NOT replace `APP_NAME_KV` — it is
+Replace `wood-calc` first, then `Wood Calc`. Do NOT replace `APP_NAME_KV` — it is
 the KV binding name (see Environment Variables) and must stay as-is.
 
 ## Commands

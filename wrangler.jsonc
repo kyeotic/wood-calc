@@ -1,5 +1,5 @@
 {
-  "name": "APP_TMP_ID",
+  "name": "wood-calc",
   "main": "src/server/worker.ts",
   "compatibility_date": "2025-11-17",
   "assets": {
@@ -11,8 +11,8 @@
   "kv_namespaces": [
     {
       "binding": "APP_NAME_KV",
-      "id": "<prod-namespace-id>",
-      "preview_id": "<preview-namespace-id>"
+      "id": "1e1dfe72d2a94efb9f2f15a8e35a315b",
+      "preview_id": "30c1b3ad9adb44898b14af0dbf48dee5"
     }
   ],
   "observability": {

@@ -1,6 +1,6 @@
 {
-  "short_name": "APP_TMP_ID",
-  "name": "APP_TMP_NAME",
+  "short_name": "wood-calc",
+  "name": "Wood Calc",
   "icons": [
     {
       "src": "favicon.ico",
